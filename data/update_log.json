@@ -1,76 +1,76 @@
 {
- "run": "2027-01-01T13:09:08Z",
+ "run": "2027-01-02T11:44:16Z",
  "series": {
   "MKT.^GSPC": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^GSPC"
   },
   "MKT.^DJI": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^DJI"
   },
   "MKT.^IXIC": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^IXIC"
   },
   "MKT.^NDX": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^NDX"
   },
   "MKT.^RUT": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^RUT"
   },
   "MKT.^VIX": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^VIX"
   },
   "MKT.^SP500TR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^SP500TR"
   },
   "ASSETS.IEF": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo IEF, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo IEF, scarto aggancio 0.00%)",
    "src": "Yahoo IEF"
   },
   "ASSETS.TLT": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo TLT, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo TLT, scarto aggancio 0.00%)",
    "src": "Yahoo TLT"
   },
   "ASSETS.SHY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo SHY, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo SHY, scarto aggancio 0.00%)",
    "src": "Yahoo SHY"
   },
   "ASSETS.AGG": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo AGG, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo AGG, scarto aggancio 0.00%)",
    "src": "Yahoo AGG"
   },
   "ASSETS.GLD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo GLD, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo GLD, scarto aggancio 0.00%)",
    "src": "Yahoo GLD"
   },
   "ASSETS.EEM": {
@@ -82,7 +82,7 @@
   "ASSETS.VWO": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo VWO, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo VWO, scarto aggancio 0.00%)",
    "src": "Yahoo VWO"
   },
   "ASSETS.EFA": {
@@ -94,7 +94,7 @@
   "ASSETS.URTH": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo URTH, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo URTH, scarto aggancio 0.00%)",
    "src": "Yahoo URTH"
   },
   "ASSETS.SWDA.MI": {
@@ -112,13 +112,13 @@
   "ASSETS.VWRL.AS": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo VWRL.AS, scarto aggancio 0.36%)",
+   "note": "+0 sedute (Yahoo VWRL.AS, scarto aggancio 0.36%)",
    "src": "Yahoo VWRL.AS"
   },
   "ASSETS.VUSA.AS": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo VUSA.AS, scarto aggancio 0.26%)",
+   "note": "+0 sedute (Yahoo VUSA.AS, scarto aggancio 0.26%)",
    "src": "Yahoo VUSA.AS"
   },
   "ASSETS.VAGF.DE": {
@@ -136,7 +136,7 @@
   "ASSETS.IBGX.AS": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo IBGX.AS, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo IBGX.AS, scarto aggancio 0.00%)",
    "src": "Yahoo IBGX.AS"
   },
   "ASSETS.SXRQ.DE": {
@@ -154,73 +154,73 @@
   "ASSETS.DJP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo DJP, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo DJP, scarto aggancio 0.00%)",
    "src": "Yahoo DJP"
   },
   "ASSETS.XLK": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLK, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLK, scarto aggancio 0.00%)",
    "src": "Yahoo XLK"
   },
   "ASSETS.XLF": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLF, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLF, scarto aggancio 0.00%)",
    "src": "Yahoo XLF"
   },
   "ASSETS.XLV": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLV, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLV, scarto aggancio 0.00%)",
    "src": "Yahoo XLV"
   },
   "ASSETS.XLE": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLE, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLE, scarto aggancio 0.00%)",
    "src": "Yahoo XLE"
   },
   "ASSETS.XLY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLY, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLY, scarto aggancio 0.00%)",
    "src": "Yahoo XLY"
   },
   "ASSETS.XLI": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLI, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLI, scarto aggancio 0.00%)",
    "src": "Yahoo XLI"
   },
   "ASSETS.XLP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLP, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLP, scarto aggancio 0.00%)",
    "src": "Yahoo XLP"
   },
   "ASSETS.XLB": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLB, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLB, scarto aggancio 0.00%)",
    "src": "Yahoo XLB"
   },
   "ASSETS.XLU": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLU, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLU, scarto aggancio 0.00%)",
    "src": "Yahoo XLU"
   },
   "ASSETS.XLRE": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLRE, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLRE, scarto aggancio 0.00%)",
    "src": "Yahoo XLRE"
   },
   "ASSETS.XLC": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute (Yahoo XLC, scarto aggancio 0.00%)",
+   "note": "+0 sedute (Yahoo XLC, scarto aggancio 0.00%)",
    "src": "Yahoo XLC"
   },
   "ASSETS.AGGI": {
@@ -280,301 +280,301 @@
   "ASSETS.FSPV": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo IVE)",
+   "note": "+0 mesi (Yahoo IVE)",
    "src": "Yahoo IVE"
   },
   "ASSETS.FSPG": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo IVW)",
+   "note": "+0 mesi (Yahoo IVW)",
    "src": "Yahoo IVW"
   },
   "ASSETS.FSPEW": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo RSP)",
+   "note": "+0 mesi (Yahoo RSP)",
    "src": "Yahoo RSP"
   },
   "ASSETS.FSDY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo SDY)",
+   "note": "+0 mesi (Yahoo SDY)",
    "src": "Yahoo SDY"
   },
   "ASSETS.FSPHD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo SPYD)",
+   "note": "+0 mesi (Yahoo SPYD)",
    "src": "Yahoo SPYD"
   },
   "ASSETS.FSPY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi (Yahoo SPY)",
+   "note": "+0 mesi (Yahoo SPY)",
    "src": "Yahoo SPY"
   },
   "ASSETS.FSPEWU": {
    "status": "ok",
    "last": "2026-12-30",
-   "note": "+1 mesi (Yahoo XDEW.DE)",
+   "note": "+0 mesi (Yahoo XDEW.DE)",
    "src": "Yahoo XDEW.DE"
   },
   "ASSETS.FSDYU": {
    "status": "ok",
    "last": "2026-12-30",
-   "note": "+1 mesi (Yahoo USDV.MI)",
+   "note": "+0 mesi (Yahoo USDV.MI)",
    "src": "Yahoo USDV.MI"
   },
   "ASSETS.MSCIEM": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 891800 NETR USD"
   },
   "ASSETS.MSCIEM_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 891800 NETR EUR"
   },
   "ASSETS.MSCIWD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 NETR USD"
   },
   "ASSETS.MSCIWD_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 NETR EUR"
   },
   "ASSETS.MSCIEMP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 891800 STRD USD"
   },
   "ASSETS.MSCIEMP_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 891800 STRD EUR"
   },
   "ASSETS.MSCIWDP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 STRD USD"
   },
   "ASSETS.MSCIWDP_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 STRD EUR"
   },
   "ASSETS.FWORLD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 NETR USD"
   },
   "ASSETS.FWORLD_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 990100 NETR EUR"
   },
   "ASSETS.MSCI_CN": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 302400 NETR USD"
   },
   "ASSETS.MSCI_CN_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 302400 NETR EUR"
   },
   "ASSETS.MSCI_IN": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 935600 NETR USD"
   },
   "ASSETS.MSCI_IN_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 935600 NETR EUR"
   },
   "ASSETS.MSCI_KR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 941000 NETR USD"
   },
   "ASSETS.MSCI_KR_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 941000 NETR EUR"
   },
   "ASSETS.MSCI_TW": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 915800 NETR USD"
   },
   "ASSETS.MSCI_TW_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 915800 NETR EUR"
   },
   "ASSETS.MSCI_BR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 907600 NETR USD"
   },
   "ASSETS.MSCI_BR_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 907600 NETR EUR"
   },
   "ASSETS.MSCI_SA": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 705405 NETR USD"
   },
   "ASSETS.MSCI_SA_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 705405 NETR EUR"
   },
   "ASSETS.MSCI_ZA": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 971000 NETR USD"
   },
   "ASSETS.MSCI_ZA_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 971000 NETR EUR"
   },
   "ASSETS.MSCI_MX": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 848400 NETR USD"
   },
   "ASSETS.MSCI_MX_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 848400 NETR EUR"
   },
   "ASSETS.FVAL": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 105868 NETR USD"
   },
   "ASSETS.FVAL_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 105868 NETR EUR"
   },
   "ASSETS.FMOM": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 703755 NETR USD"
   },
   "ASSETS.FMOM_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 703755 NETR EUR"
   },
   "ASSETS.FQUAL": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 702787 NETR USD"
   },
   "ASSETS.FQUAL_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 702787 NETR EUR"
   },
   "ASSETS.FSNQ": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 705169 NETR USD"
   },
   "ASSETS.FSNQ_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 705169 NETR EUR"
   },
   "ASSETS.FMINV": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 129896 NETR USD"
   },
   "ASSETS.FMINV_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 129896 NETR EUR"
   },
   "ASSETS.FSMALL": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 106230 NETR USD"
   },
   "ASSETS.FSMALL_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 106230 NETR EUR"
   },
   "ASSETS.FEQW": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 129857 NETR USD"
   },
   "ASSETS.FEQW_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 129857 NETR EUR"
   },
   "ASSETS.FHDY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 136064 NETR USD"
   },
   "ASSETS.FHDY_EUR": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 mesi",
+   "note": "+0 mesi",
    "src": "MSCI 136064 NETR EUR"
   },
   "ASSETS.BRENT": {
@@ -952,7 +952,7 @@
   "MACROF.EXUSEU": {
    "status": "ok",
    "last": "2026-12",
-   "note": "+1",
+   "note": "+0",
    "src": "FRED EXUSEU"
   },
   "MACROF.CP0000EZ19M086NEST": {
@@ -970,7 +970,7 @@
   "MACRO.eur": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1",
+   "note": "+0",
    "src": "FRED DEXUSEU"
   },
   "BUND.DE10_OECD": {
@@ -1330,133 +1330,133 @@
   "XTRA.SPY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo SPY"
   },
   "XTRA.RSP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo RSP"
   },
   "XTRA.QQQ": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo QQQ"
   },
   "XTRA.IWM": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo IWM"
   },
   "XTRA.GC=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo GC=F"
   },
   "XTRA.HG=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo HG=F"
   },
   "XTRA.CL=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo CL=F"
   },
   "XTRA.BZ=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo BZ=F"
   },
   "XTRA.NG=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo NG=F"
   },
   "XTRA.SI=F": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo SI=F"
   },
   "XTRA.DX-Y.NYB": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo DX-Y.NYB"
   },
   "XTRA.EURUSD=X": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo EURUSD=X"
   },
   "XTRA.^VIX": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^VIX"
   },
   "XTRA.^VIX3M": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^VIX3M"
   },
   "XTRA.^VIX9D": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^VIX9D"
   },
   "XTRA.^MOVE": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^MOVE"
   },
   "XTRA.^SKEW": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^SKEW"
   },
   "XTRA.HYG": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo HYG"
   },
   "XTRA.LQD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo LQD"
   },
   "XTRA.TIP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo TIP"
   },
   "XTRA.BTC-USD": {
    "status": "ok",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "note": "+1 sedute",
    "src": "Yahoo BTC-USD"
   },
   "XTRA.^STOXX50E": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ^STOXX50E"
   },
   "XTRA.^GDAXI": {
@@ -1480,114 +1480,114 @@
   "XTRA.EEM": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo EEM"
   },
   "XTRA.ACWI": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo ACWI"
   },
   "XTRA.URTH": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo URTH"
   },
   "XTRA.XLK": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLK"
   },
   "XTRA.XLF": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLF"
   },
   "XTRA.XLV": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLV"
   },
   "XTRA.XLE": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLE"
   },
   "XTRA.XLY": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLY"
   },
   "XTRA.XLI": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLI"
   },
   "XTRA.XLP": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLP"
   },
   "XTRA.XLB": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLB"
   },
   "XTRA.XLU": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLU"
   },
   "XTRA.XLRE": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLRE"
   },
   "XTRA.XLC": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo XLC"
   },
   "XTRA.SMH": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo SMH"
   },
   "XTRA.TLT": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo TLT"
   },
   "XTRA.IEF": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo IEF"
   },
   "XTRA.GLD": {
    "status": "ok",
    "last": "2026-12-31",
-   "note": "+1 sedute",
+   "note": "+0 sedute",
    "src": "Yahoo GLD"
   },
   "PESNAP": {
    "status": "ok",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "note": "28/28 ETF",
    "src": "Yahoo (quoteSummary)"
   }
@@ -1779,76 +1779,76 @@
   }
  ],
  "timing": {
-  "MKT.^GSPC": 0.8,
-  "MKT.^DJI": 0.3,
+  "MKT.^GSPC": 0.9,
+  "MKT.^DJI": 0.2,
   "MKT.^IXIC": 0.2,
-  "MKT.^NDX": 0.2,
+  "MKT.^NDX": 0.1,
   "MKT.^RUT": 0.2,
-  "MKT.^VIX": 0.3,
-  "MKT.^SP500TR": 0.3,
-  "ASSETS.IEF": 0.3,
-  "ASSETS.TLT": 0.3,
-  "ASSETS.SHY": 0.3,
-  "ASSETS.AGG": 0.3,
-  "ASSETS.GLD": 0.3,
-  "ASSETS.VWO": 0.3,
-  "ASSETS.URTH": 0.3,
-  "ASSETS.SWDA.MI": 0.3,
-  "ASSETS.XEON.DE": 0.2,
-  "ASSETS.VWRL.AS": 0.4,
-  "ASSETS.VUSA.AS": 0.4,
+  "MKT.^VIX": 0.2,
+  "MKT.^SP500TR": 0.1,
+  "ASSETS.IEF": 0.2,
+  "ASSETS.TLT": 0.2,
+  "ASSETS.SHY": 0.2,
+  "ASSETS.AGG": 0.2,
+  "ASSETS.GLD": 0.4,
+  "ASSETS.VWO": 0.2,
+  "ASSETS.URTH": 0.2,
+  "ASSETS.SWDA.MI": 0.2,
+  "ASSETS.XEON.DE": 0.1,
+  "ASSETS.VWRL.AS": 0.2,
+  "ASSETS.VUSA.AS": 0.2,
   "ASSETS.VAGF.DE": 0.2,
-  "ASSETS.CSBGE3.MI": 0.3,
-  "ASSETS.IBGX.AS": 0.3,
-  "ASSETS.SXRQ.DE": 0.3,
-  "ASSETS.SXRT.DE": 0.3,
+  "ASSETS.CSBGE3.MI": 0.2,
+  "ASSETS.IBGX.AS": 0.2,
+  "ASSETS.SXRQ.DE": 0.2,
+  "ASSETS.SXRT.DE": 0.1,
   "ASSETS.DJP": 0.2,
-  "ASSETS.XLK": 0.3,
-  "ASSETS.XLF": 0.3,
-  "ASSETS.XLV": 0.3,
+  "ASSETS.XLK": 0.2,
+  "ASSETS.XLF": 0.2,
+  "ASSETS.XLV": 0.2,
   "ASSETS.XLE": 0.3,
-  "ASSETS.XLY": 0.3,
-  "ASSETS.XLI": 0.3,
-  "ASSETS.XLP": 0.3,
-  "ASSETS.XLB": 0.3,
-  "ASSETS.XLU": 0.3,
-  "ASSETS.XLRE": 0.3,
-  "ASSETS.XLC": 0.3,
-  "ASSETS.AGGI": 0.5,
-  "ASSETS.IE15": 7.2,
-  "ASSETS.EMBE": 0.3,
-  "ASSETS.CRUD": 0.3,
-  "ASSETS.BRNT": 0.3,
-  "ASSETS.IGLN": 7.2,
-  "ASSETS.XGLD": 0.3,
-  "ASSETS.PHAG": 0.3,
+  "ASSETS.XLY": 0.2,
+  "ASSETS.XLI": 0.2,
+  "ASSETS.XLP": 0.2,
+  "ASSETS.XLB": 0.2,
+  "ASSETS.XLU": 0.2,
+  "ASSETS.XLRE": 0.2,
+  "ASSETS.XLC": 0.2,
+  "ASSETS.AGGI": 0.2,
+  "ASSETS.IE15": 6.6,
+  "ASSETS.EMBE": 0.2,
+  "ASSETS.CRUD": 0.2,
+  "ASSETS.BRNT": 0.2,
+  "ASSETS.IGLN": 6.7,
+  "ASSETS.XGLD": 0.2,
+  "ASSETS.PHAG": 0.2,
   "ASSETS.FSPV": 0.3,
-  "ASSETS.FSPG": 0.3,
-  "ASSETS.FSPEW": 0.3,
-  "ASSETS.FSDY": 0.3,
-  "ASSETS.FSPHD": 0.3,
-  "ASSETS.FSPY": 0.3,
-  "ASSETS.FSPEWU": 0.4,
-  "ASSETS.FSDYU": 0.3,
+  "ASSETS.FSPG": 0.2,
+  "ASSETS.FSPEW": 0.2,
+  "ASSETS.FSDY": 0.2,
+  "ASSETS.FSPHD": 0.2,
+  "ASSETS.FSPY": 0.2,
+  "ASSETS.FSPEWU": 0.2,
+  "ASSETS.FSDYU": 0.2,
   "ASSETS.MSCIEM": 0.3,
-  "ASSETS.MSCIEM_EUR": 0.2,
+  "ASSETS.MSCIEM_EUR": 0.3,
   "ASSETS.MSCIWD": 0.3,
-  "ASSETS.MSCIWD_EUR": 0.4,
-  "ASSETS.MSCIEMP": 0.2,
+  "ASSETS.MSCIWD_EUR": 0.3,
+  "ASSETS.MSCIEMP": 0.4,
   "ASSETS.MSCIEMP_EUR": 0.3,
-  "ASSETS.MSCIWDP": 0.3,
-  "ASSETS.MSCIWDP_EUR": 0.2,
+  "ASSETS.MSCIWDP": 0.2,
+  "ASSETS.MSCIWDP_EUR": 0.3,
   "ASSETS.FWORLD": 0.3,
-  "ASSETS.FWORLD_EUR": 0.2,
+  "ASSETS.FWORLD_EUR": 0.3,
   "ASSETS.MSCI_CN": 0.4,
-  "ASSETS.MSCI_CN_EUR": 0.3,
+  "ASSETS.MSCI_CN_EUR": 0.4,
   "ASSETS.MSCI_IN": 0.2,
   "ASSETS.MSCI_IN_EUR": 0.2,
   "ASSETS.MSCI_KR": 0.2,
-  "ASSETS.MSCI_KR_EUR": 0.2,
-  "ASSETS.MSCI_TW": 0.3,
-  "ASSETS.MSCI_TW_EUR": 0.4,
-  "ASSETS.MSCI_BR": 0.2,
+  "ASSETS.MSCI_KR_EUR": 0.3,
+  "ASSETS.MSCI_TW": 0.2,
+  "ASSETS.MSCI_TW_EUR": 0.3,
+  "ASSETS.MSCI_BR": 0.3,
   "ASSETS.MSCI_BR_EUR": 0.3,
   "ASSETS.MSCI_SA": 0.2,
   "ASSETS.MSCI_SA_EUR": 0.2,
@@ -1861,58 +1861,58 @@
   "ASSETS.FMOM": 0.2,
   "ASSETS.FMOM_EUR": 0.3,
   "ASSETS.FQUAL": 0.3,
-  "ASSETS.FQUAL_EUR": 0.6,
+  "ASSETS.FQUAL_EUR": 0.3,
   "ASSETS.FSNQ": 0.2,
-  "ASSETS.FSNQ_EUR": 0.6,
-  "ASSETS.FMINV": 0.4,
-  "ASSETS.FMINV_EUR": 0.4,
-  "ASSETS.FSMALL": 0.2,
+  "ASSETS.FSNQ_EUR": 0.4,
+  "ASSETS.FMINV": 0.3,
+  "ASSETS.FMINV_EUR": 0.2,
+  "ASSETS.FSMALL": 0.3,
   "ASSETS.FSMALL_EUR": 0.4,
   "ASSETS.FEQW": 0.2,
-  "ASSETS.FEQW_EUR": 0.3,
+  "ASSETS.FEQW_EUR": 0.9,
   "ASSETS.FHDY": 0.3,
   "ASSETS.FHDY_EUR": 0.3,
-  "ASSETS.CPI_EA": 1.7,
-  "ASSETS.CPI_IT": 2.4,
-  "ASSETS.BTP10C": 1.6,
-  "YIELDS.IRLTLT01ITM156N": 0.5,
-  "YIELDS._rates.ECBDFR": 2.3,
-  "YIELDS._rates.ECBMRRFR": 2.0,
-  "MACROF.IRLTLT01DEM156N": 1.9,
-  "MACROF.EXUSEU": 2.4,
-  "MACROF.CP0000EZ19M086NEST": 1.3,
+  "ASSETS.CPI_EA": 4.1,
+  "ASSETS.CPI_IT": 3.9,
+  "ASSETS.BTP10C": 2.9,
+  "YIELDS.IRLTLT01ITM156N": 0.4,
+  "YIELDS._rates.ECBDFR": 2.4,
+  "YIELDS._rates.ECBMRRFR": 1.0,
+  "MACROF.IRLTLT01DEM156N": 0.9,
+  "MACROF.EXUSEU": 3.0,
+  "MACROF.CP0000EZ19M086NEST": 3.1,
   "MACRO.eur": 0.6,
-  "BUND.DE10_OECD": 0.4,
+  "BUND.DE10_OECD": 0.5,
   "BUND.DE10_ECB": 0.4,
-  "BUND.DE10_BBK": 0.9,
+  "BUND.DE10_BBK": 0.8,
   "BUND.DE5_BBK": 0.4,
-  "BUND.DE2_BBK": 0.4,
+  "BUND.DE2_BBK": 0.6,
   "SIGNALS.CAPE": 0.0,
   "SIGNALS.PE": 0.0,
-  "EUCURVE.AAA_3M": 1.9,
-  "EUCURVE.AAA_1Y": 1.8,
-  "EUCURVE.AAA_2Y": 2.0,
-  "EUCURVE.AAA_3Y": 1.9,
-  "EUCURVE.AAA_5Y": 2.0,
-  "EUCURVE.AAA_7Y": 1.9,
-  "EUCURVE.AAA_10Y": 1.8,
-  "EUCURVE.AAA_15Y": 1.6,
-  "EUCURVE.AAA_20Y": 1.8,
-  "EUCURVE.AAA_30Y": 1.7,
-  "EUCURVE.ALL_3M": 1.7,
-  "EUCURVE.ALL_1Y": 1.6,
-  "EUCURVE.ALL_2Y": 1.4,
-  "EUCURVE.ALL_3Y": 2.2,
-  "EUCURVE.ALL_5Y": 1.8,
-  "EUCURVE.ALL_7Y": 2.2,
-  "EUCURVE.ALL_10Y": 2.0,
-  "EUCURVE.ALL_15Y": 1.7,
-  "EUCURVE.ALL_20Y": 1.7,
+  "EUCURVE.AAA_3M": 1.2,
+  "EUCURVE.AAA_1Y": 2.4,
+  "EUCURVE.AAA_2Y": 2.7,
+  "EUCURVE.AAA_3Y": 2.2,
+  "EUCURVE.AAA_5Y": 1.7,
+  "EUCURVE.AAA_7Y": 3.3,
+  "EUCURVE.AAA_10Y": 5.3,
+  "EUCURVE.AAA_15Y": 1.9,
+  "EUCURVE.AAA_20Y": 1.7,
+  "EUCURVE.AAA_30Y": 1.8,
+  "EUCURVE.ALL_3M": 1.9,
+  "EUCURVE.ALL_1Y": 2.3,
+  "EUCURVE.ALL_2Y": 2.1,
+  "EUCURVE.ALL_3Y": 2.3,
+  "EUCURVE.ALL_5Y": 1.9,
+  "EUCURVE.ALL_7Y": 1.9,
+  "EUCURVE.ALL_10Y": 1.8,
+  "EUCURVE.ALL_15Y": 2.0,
+  "EUCURVE.ALL_20Y": 2.6,
   "EUCURVE.ALL_30Y": 2.0,
-  "EUCURVE.GOV10_IT": 2.2,
-  "EUCURVE.GOV10_DE": 2.1,
-  "EUCURVE.GOV10_FR": 1.9,
-  "EUCURVE.GOV10_ES": 2.4,
+  "EUCURVE.GOV10_IT": 1.9,
+  "EUCURVE.GOV10_DE": 2.6,
+  "EUCURVE.GOV10_FR": 2.7,
+  "EUCURVE.GOV10_ES": 2.6,
   "XTRA.SPY": 0.2,
   "XTRA.RSP": 0.1,
   "XTRA.QQQ": 0.2,
@@ -1922,38 +1922,38 @@
   "XTRA.CL=F": 0.2,
   "XTRA.BZ=F": 0.2,
   "XTRA.NG=F": 0.2,
-  "XTRA.SI=F": 0.1,
+  "XTRA.SI=F": 0.2,
   "XTRA.DX-Y.NYB": 0.2,
   "XTRA.EURUSD=X": 0.2,
   "XTRA.^VIX": 0.1,
   "XTRA.^VIX3M": 0.2,
-  "XTRA.^VIX9D": 0.1,
-  "XTRA.^MOVE": 0.2,
-  "XTRA.^SKEW": 0.2,
-  "XTRA.HYG": 0.3,
+  "XTRA.^VIX9D": 0.2,
+  "XTRA.^MOVE": 0.1,
+  "XTRA.^SKEW": 0.1,
+  "XTRA.HYG": 0.2,
   "XTRA.LQD": 0.2,
-  "XTRA.TIP": 0.2,
+  "XTRA.TIP": 0.6,
   "XTRA.BTC-USD": 0.2,
   "XTRA.^STOXX50E": 0.2,
-  "XTRA.^GDAXI": 0.3,
+  "XTRA.^GDAXI": 0.1,
   "XTRA.FTSEMIB.MI": 0.2,
-  "XTRA.^N225": 0.1,
+  "XTRA.^N225": 0.2,
   "XTRA.EEM": 0.1,
   "XTRA.ACWI": 0.2,
   "XTRA.URTH": 0.1,
   "XTRA.XLK": 0.1,
   "XTRA.XLF": 0.1,
-  "XTRA.XLV": 0.2,
-  "XTRA.XLE": 0.2,
-  "XTRA.XLY": 0.1,
+  "XTRA.XLV": 0.1,
+  "XTRA.XLE": 0.1,
+  "XTRA.XLY": 0.2,
   "XTRA.XLI": 0.1,
-  "XTRA.XLP": 0.2,
-  "XTRA.XLB": 0.1,
-  "XTRA.XLU": 0.2,
+  "XTRA.XLP": 0.1,
+  "XTRA.XLB": 0.2,
+  "XTRA.XLU": 0.1,
   "XTRA.XLRE": 0.1,
   "XTRA.XLC": 0.1,
   "XTRA.SMH": 0.2,
-  "XTRA.TLT": 0.2,
+  "XTRA.TLT": 0.1,
   "XTRA.IEF": 0.1,
   "XTRA.GLD": 0.1
  },
